@@ -129,4 +129,3 @@
 
 **Подробнее:** см. `ted_conferences_dashboard/README.md`.
 
----
